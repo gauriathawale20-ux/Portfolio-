@@ -1,0 +1,91 @@
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  padding: 14px 28px;
+  background: transparent;
+  pointer-events: none;
+}
+
+.topbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: all;
+}
+
+.topbar__monogram {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  background: var(--card);
+  border: 1px solid var(--line2);
+  font-family: var(--disp);
+  font-weight: 700;
+  font-size: .88rem;
+  color: var(--ink);
+  text-decoration: none;
+  letter-spacing: .01em;
+  flex-shrink: 0;
+  box-shadow: 0 1px 4px rgba(26,23,34,.08);
+  transition: box-shadow .18s ease;
+}
+.topbar__monogram:hover { box-shadow: 0 3px 10px rgba(26,23,34,.14); }
+
+.topbar__nav {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  list-style: none;
+  background: var(--card);
+  border: 1px solid var(--line2);
+  border-radius: 999px;
+  padding: 5px 8px;
+  box-shadow: 0 1px 4px rgba(26,23,34,.08);
+}
+
+.topbar__nav li a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--sans);
+  font-size: .88rem;
+  font-weight: 500;
+  color: var(--ink2);
+  text-decoration: none;
+  padding: 6px 13px;
+  border-radius: 999px;
+  transition: background .15s ease, color .15s ease;
+  white-space: nowrap;
+}
+.topbar__nav li a:hover {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.topbar__nav li a svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  opacity: .65;
+}
+.topbar__nav li a:hover svg { opacity: 1; }
+
+.topbar__cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  background: #FFD726;
+  color: var(--ink);
+  text-decoration: none;
+  flex-shrink: 0;
+  box-shadow: 0 1px 4px rgba(26,23,34,.12);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.topbar__cta:hover { transform: scale(1.08); box-shadow: 0 4px 14px rgba(26,23,34,.18); }
+.topbar__cta svg { width: 18px; height: 18px; }

@@ -1,0 +1,91 @@
+.pc-root { position: relative; width: 100%; }
+
+.pc-track {
+  position: relative;
+  height: 350px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.pc-stage {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  perspective: 1000px;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.pc-cylinder {
+  position: relative;
+  display: flex;
+  height: 100%;
+  origin-center: center;
+  cursor: grab;
+  justify-content: center;
+  transform-style: preserve-3d;
+}
+.pc-cylinder:active { cursor: grabbing; }
+
+.pc-face {
+  position: absolute;
+  display: flex;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  padding: 8px;
+  box-sizing: border-box;
+  origin-center: center;
+}
+
+.pc-img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  aspect-ratio: 3 / 4;
+  pointer-events: none;
+  display: block;
+}
+
+/* Lightbox overlay */
+.pc-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.pc-overlay-img {
+  max-width: min(90vw, 520px);
+  max-height: 88dvh;
+  border-radius: 16px;
+  object-fit: contain;
+  display: block;
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.5);
+}
+
+.pc-close {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease;
+}
+.pc-close:hover { background: rgba(255, 255, 255, 0.28); }

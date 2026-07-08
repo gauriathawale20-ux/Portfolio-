@@ -1,0 +1,104 @@
+.footer {
+  min-height: 50dvh;
+  background: #0d0c11;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  scroll-snap-align: start;
+}
+
+.footer__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: clamp(48px, 7vh, 80px) clamp(32px, 4.5vw, 64px) 0;
+}
+
+.footer__quote {
+  font-family: var(--disp);
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.9);
+  display: block;
+  margin-bottom: 20px;
+}
+
+.footer__tagline {
+  font-family: var(--sans);
+  font-size: clamp(.95rem, 1.4vw, 1.2rem);
+  font-weight: 500;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+.footer__sub {
+  font-family: var(--sans);
+  font-size: clamp(.85rem, 1.1vw, 1rem);
+  color: rgba(255, 255, 255, 0.45);
+}
+
+/* Social icon buttons */
+.footer__links {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.footer__link {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.65);
+  text-decoration: none;
+  transition: background 0.22s ease, color 0.22s ease, border-color 0.22s ease;
+}
+.footer__link:hover {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.22);
+}
+.footer__link svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+/* Full-bleed oversized name */
+.footer__name {
+  font-family: var(--disp);
+  font-size: clamp(3.5rem, 13.5vw, 14rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 0.88;
+  color: #fff;
+  white-space: nowrap;
+  padding: 0 clamp(24px, 3.5vw, 52px);
+  margin-top: auto;
+  display: block;
+  user-select: none;
+}
+
+/* Bottom bar */
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: clamp(18px, 2.5vh, 30px) clamp(32px, 4.5vw, 64px);
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  margin-top: 28px;
+}
+
+.footer__copy,
+.footer__made {
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.3);
+}

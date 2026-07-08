@@ -1,0 +1,71 @@
+/* =============================================
+   DESIGN TOKENS
+   ============================================= */
+:root {
+  --bg:          #FBFAF7;
+  --panel:       #F3F0FB;
+  --card:        #FFFFFF;
+  --ink:         #1A1722;
+  --ink2:        #46414F;
+  --dim:         #736E7E;
+  --line:        rgba(26,23,34,.10);
+  --line2:       rgba(26,23,34,.16);
+  --accent:      #5A3FD0;
+  --accent-d:    #4326B0;
+  --accent-soft: #ECE7FB;
+  --accent-line: rgba(90,63,208,.30);
+
+  --disp: "Bricolage Grotesque", Georgia, serif;
+  --sans: "Inter", system-ui, sans-serif;
+
+  --cs: 1; /* card scale token */
+}
+
+/* =============================================
+   RESET & BASE
+   ============================================= */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-snap-type: y mandatory;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-snap-type: none; }
+}
+
+body {
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+::selection { background: var(--accent); color: #fff; }
+
+.col {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}

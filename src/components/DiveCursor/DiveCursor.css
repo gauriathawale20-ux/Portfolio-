@@ -1,0 +1,30 @@
+.dive-cursor {
+  position: fixed;
+  top: 0; left: 0;
+  z-index: 200;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 11px 17px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-family: var(--sans);
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .02em;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform, opacity;
+  /* position + scale set entirely by JS each rAF — no transform transition */
+  transition: opacity .2s ease;
+  box-shadow: 0 8px 24px rgba(90,63,208,.35);
+}
+.dive-cursor.is-visible { opacity: 1; }
+.dive-cursor__arrow { font-size: .9rem; line-height: 1; }
+
+@media (hover: hover) and (pointer: fine) {
+  .dive-on .work-card,
+  .dive-on .work-card * { cursor: none; }
+}
