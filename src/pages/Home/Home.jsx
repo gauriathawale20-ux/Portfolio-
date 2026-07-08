@@ -238,7 +238,7 @@ export default function Home() {
                     <span className="work-card__pill">
                       <span className="work-card__arrow" aria-hidden="true">↑</span> +200% conversion
                     </span>
-                    <h3 className="work-card__title">One number leaders can trust</h3>
+                    <h3 className="work-card__title">Connecting scattered markets into a single source of value clients could use</h3>
                     <p className="work-card__subtitle">
                       A 0 to 1 hierarchy that turns scattered regional data into a single figure global teams rely on.
                     </p>
@@ -262,7 +262,7 @@ export default function Home() {
                     <span className="work-card__pill">
                       <span className="work-card__arrow" aria-hidden="true">↓</span> 12 days → hours
                     </span>
-                    <h3 className="work-card__title">AI does the work. The broker keeps the judgment.</h3>
+                    <h3 className="work-card__title">Fixing the quote workflow that ate two weeks every time</h3>
                     <p className="work-card__subtitle">
                       A days-long quote comparison, redrawn so the client can finally see the reasoning behind the advice.
                     </p>

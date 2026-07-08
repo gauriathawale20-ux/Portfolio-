@@ -21,7 +21,7 @@ export default function Footer() {
             </svg>
           </a>
           <a
-            href="[CV LINK]"
+            href="https://drive.google.com/file/d/1LOfpo5MTQ1HEn2jv1hC-UU8CstXlWSOH/view?usp=sharing"
             className="footer__link"
             target="_blank"
             rel="noopener noreferrer"

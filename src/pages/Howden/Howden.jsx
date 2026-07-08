@@ -1,4 +1,6 @@
 import { useEffect, useState, useRef } from 'react'
+import Footer from '../../components/Footer/Footer'
+import CaseStudyNav from '../../components/CaseStudyNav/CaseStudyNav'
 import './Howden.css'
 
 function runScripts(container) {
@@ -50,7 +52,7 @@ export default function Howden() {
         const a = document.createElement('a')
         a.href = '/'
         a.className = 'cs-back'
-        a.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>Back to work'
+        a.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>Back'
         col.insertBefore(a, col.firstChild)
       }
     }
@@ -66,6 +68,14 @@ export default function Howden() {
   }
 
   return (
-    <div ref={contentRef} className="cs2-page" dangerouslySetInnerHTML={{ __html: html }} />
+    <>
+      <div ref={contentRef} className="cs2-page" dangerouslySetInnerHTML={{ __html: html }} />
+      <CaseStudyNav
+        to="/case-study-saas"
+        label="Previous case study"
+        title="Connecting scattered markets into a single source of value clients could use"
+      />
+      <Footer />
+    </>
   )
 }

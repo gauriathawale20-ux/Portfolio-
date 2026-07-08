@@ -1,5 +1,7 @@
 import { useEffect, useState, useRef } from 'react'
 import { Link } from 'react-router-dom'
+import Footer from '../../components/Footer/Footer'
+import CaseStudyNav from '../../components/CaseStudyNav/CaseStudyNav'
 import './CaseStudySaaS.css'
 
 function runScripts(container) {
@@ -82,7 +84,7 @@ export default function CaseStudySaaS() {
         const a = document.createElement('a')
         a.href = '/'
         a.className = 'cs-back'
-        a.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>Back to work'
+        a.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>Back'
         col.insertBefore(a, col.firstChild)
       }
     }
@@ -98,6 +100,14 @@ export default function CaseStudySaaS() {
   }
 
   return (
-    <div ref={contentRef} className="cs1-page" dangerouslySetInnerHTML={{ __html: html }} />
+    <>
+      <div ref={contentRef} className="cs1-page" dangerouslySetInnerHTML={{ __html: html }} />
+      <CaseStudyNav
+        to="/howden"
+        label="Next case study"
+        title="Fixing the quote workflow that ate two weeks every time"
+      />
+      <Footer />
+    </>
   )
 }
